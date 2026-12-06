@@ -1,4 +1,4 @@
-﻿// Pragmas
+// Pragmas
 $splice(PassPragmas)
 
 // TODO: Keywords (shader_feature) incompatible with compute

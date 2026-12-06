@@ -1,4 +1,4 @@
-﻿${VFXBegin:VFXVertexProbeDeclareVaryings}
+${VFXBegin:VFXVertexProbeDeclareVaryings}
 //Store the contributions along the 2x3 directions (6xfloat3)
 // the matrices are considered as arrays so the semantic must be incremented by 3
 float3x3 bakeDiffuseLighting : BAKEDIFFUSE0;
